@@ -1,9 +1,5 @@
-body{
-    font-family: 'Playwrite CU',cursive;
-}
-h1{
-    font-family: 'Playwrite CU',sans-serif;
-}
-p{
-    font-family: 'Playwrite CU',cursive;
+section{
+    border: 2px solid blue;
+    padding: 20px;
+    margin:10px;
 }
